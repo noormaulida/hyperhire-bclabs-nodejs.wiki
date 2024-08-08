@@ -12,5 +12,5 @@ with the detail like this:
 - model: selected LLM Model (llama2/mistral)
 - array of questions: list of questions (string)
 
-Detail of these APIs will be on [Postman API Documentation](https://www.postman.com/nrmld/workspace/hyperhire-distributed-llm-assignment-noor-maulida/folder/158398-4feb623d-453c-46ca-91fd-0fd24d57f697?action=share&source=copy-link&creator=158398&ctx=documentation).
+Detail of these APIs will be on [Postman API Documentation folder NestJS](https://www.postman.com/nrmld/workspace/hyperhire-distributed-llm-assignment-noor-maulida/folder/158398-4feb623d-453c-46ca-91fd-0fd24d57f697?action=share&source=copy-link&creator=158398&ctx=documentation).
 
